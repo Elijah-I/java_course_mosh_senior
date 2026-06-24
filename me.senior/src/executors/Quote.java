@@ -1,4 +1,4 @@
-package com.codewithmosh.executors;
+package executors;
 
 public class Quote {
   private final String site;

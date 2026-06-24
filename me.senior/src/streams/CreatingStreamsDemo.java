@@ -1,4 +1,4 @@
-package com.codewithmosh.streams;
+package streams;
 
 import java.util.ArrayList;
 import java.util.Arrays;

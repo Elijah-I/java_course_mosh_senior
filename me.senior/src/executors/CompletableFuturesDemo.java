@@ -1,4 +1,4 @@
-package com.codewithmosh.executors;
+package executors;
 
 import java.time.Duration;
 import java.time.LocalTime;

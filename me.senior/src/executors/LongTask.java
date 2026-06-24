@@ -1,4 +1,4 @@
-package com.codewithmosh.executors;
+package executors;
 
 public class LongTask {
   public static void simulate() {

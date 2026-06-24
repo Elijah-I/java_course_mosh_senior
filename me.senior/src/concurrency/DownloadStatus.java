@@ -1,4 +1,4 @@
-package com.codewithmosh.concurrency;
+package concurrency;
 
 import java.util.concurrent.atomic.LongAdder;
 

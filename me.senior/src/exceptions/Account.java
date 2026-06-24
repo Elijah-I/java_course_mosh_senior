@@ -1,4 +1,4 @@
-package com.codewithmosh.exceptions;
+package exceptions;
 
 public class Account {
   private float balance;

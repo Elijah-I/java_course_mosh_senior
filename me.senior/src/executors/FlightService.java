@@ -1,4 +1,4 @@
-package com.codewithmosh.executors;
+package executors;
 
 import java.util.List;
 import java.util.Random;

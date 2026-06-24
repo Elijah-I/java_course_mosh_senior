@@ -1,4 +1,4 @@
-package com.codewithmosh.streams;
+package streams;
 
 public class StreamsDemo {
   public static void show() {

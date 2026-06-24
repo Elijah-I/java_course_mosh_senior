@@ -1,4 +1,4 @@
-package com.codewithmosh.streams;
+package streams;
 
 public class Movie implements Comparable<Movie> {
   private String title;

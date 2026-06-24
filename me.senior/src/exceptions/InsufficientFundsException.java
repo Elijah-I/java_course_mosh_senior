@@ -1,4 +1,4 @@
-package com.codewithmosh.exceptions;
+package exceptions;
 
 // Checked -> Exception
 // Unchecked (runtime) -> RuntimeException
